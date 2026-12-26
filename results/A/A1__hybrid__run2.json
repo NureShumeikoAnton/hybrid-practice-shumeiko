@@ -1,0 +1,252 @@
+{
+ "problem": "A1",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-27T00:47:01",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "1": {
+    "Name": "Dmytro",
+    "Language": "Java",
+    "Editor": "IntelliJ",
+    "Drink": "water",
+    "OS": "ChromeOS"
+   },
+   "2": {
+    "Name": "Anton",
+    "Language": "Go",
+    "Editor": "Zed",
+    "Drink": "kefir",
+    "OS": "FreeBSD"
+   },
+   "3": {
+    "Name": "Yevhen",
+    "Language": "Rust",
+    "Editor": "Emacs",
+    "Drink": "coffee",
+    "OS": "macOS"
+   },
+   "4": {
+    "Name": "Vira",
+    "Language": "Kotlin",
+    "Editor": "VS Code",
+    "Drink": "tea",
+    "OS": "Linux"
+   },
+   "5": {
+    "Name": "Bohdana",
+    "Language": "Python",
+    "Editor": "Vim",
+    "Drink": "cocoa",
+    "OS": "Windows"
+   }
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Anton": [
+       1,
+       5
+      ],
+      "Bohdana": [
+       1,
+       5
+      ],
+      "Vira": [
+       1,
+       5
+      ],
+      "Dmytro": [
+       1,
+       5
+      ],
+      "Yevhen": [
+       1,
+       5
+      ],
+      "Rust": [
+       1,
+       5
+      ],
+      "Go": [
+       1,
+       5
+      ],
+      "Python": [
+       1,
+       5
+      ],
+      "Java": [
+       1,
+       5
+      ],
+      "Kotlin": [
+       1,
+       5
+      ],
+      "Vim": [
+       1,
+       5
+      ],
+      "Emacs": [
+       1,
+       5
+      ],
+      "VS_Code": [
+       1,
+       5
+      ],
+      "IntelliJ": [
+       1,
+       5
+      ],
+      "Zed": [
+       1,
+       5
+      ],
+      "tea": [
+       1,
+       5
+      ],
+      "coffee": [
+       1,
+       5
+      ],
+      "kefir": [
+       1,
+       5
+      ],
+      "water": [
+       1,
+       5
+      ],
+      "cocoa": [
+       1,
+       5
+      ],
+      "Linux": [
+       1,
+       5
+      ],
+      "macOS": [
+       1,
+       5
+      ],
+      "Windows": [
+       1,
+       5
+      ],
+      "FreeBSD": [
+       1,
+       5
+      ],
+      "ChromeOS": [
+       1,
+       5
+      ]
+     },
+     "all_different": [
+      [
+       "Anton",
+       "Bohdana",
+       "Vira",
+       "Dmytro",
+       "Yevhen"
+      ],
+      [
+       "Rust",
+       "Go",
+       "Python",
+       "Java",
+       "Kotlin"
+      ],
+      [
+       "Vim",
+       "Emacs",
+       "VS_Code",
+       "IntelliJ",
+       "Zed"
+      ],
+      [
+       "tea",
+       "coffee",
+       "kefir",
+       "water",
+       "cocoa"
+      ],
+      [
+       "Linux",
+       "macOS",
+       "Windows",
+       "FreeBSD",
+       "ChromeOS"
+      ]
+     ],
+     "constraints": [
+      "tea < cocoa",
+      "Java < FreeBSD",
+      "abs(water - Zed) == 1",
+      "abs(IntelliJ - Zed) == 1",
+      "coffee == Rust",
+      "Anton == FreeBSD",
+      "ChromeOS == 1",
+      "water != Emacs",
+      "VS_Code == Linux",
+      "Zed + 1 == Yevhen",
+      "abs(Vira - macOS) == 1",
+      "Bohdana == 5",
+      "Kotlin == 4",
+      "Python != kefir",
+      "Rust + 1 == Kotlin",
+      "Emacs < Kotlin",
+      "macOS == 3",
+      "abs(Vim - tea) == 1"
+     ]
+    },
+    "errors": [],
+    "warnings": []
+   }
+  ],
+  "solver": {
+   "status": "unique",
+   "n_solutions": 1,
+   "objective": null,
+   "first_solution": {
+    "Anton": 2,
+    "Bohdana": 5,
+    "Vira": 4,
+    "Dmytro": 1,
+    "Yevhen": 3,
+    "Rust": 3,
+    "Go": 2,
+    "Python": 5,
+    "Java": 1,
+    "Kotlin": 4,
+    "Vim": 5,
+    "Emacs": 3,
+    "VS_Code": 4,
+    "IntelliJ": 1,
+    "Zed": 2,
+    "tea": 4,
+    "coffee": 3,
+    "kefir": 2,
+    "water": 1,
+    "cocoa": 5,
+    "Linux": 4,
+    "macOS": 3,
+    "Windows": 5,
+    "FreeBSD": 2,
+    "ChromeOS": 1
+   }
+  }
+ },
+ "error": null,
+ "seconds": 16.6,
+ "llm_calls": 18
+}

@@ -1,0 +1,23 @@
+{
+ "problem": "A5",
+ "pipeline": "monolith",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-27T00:49:02",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Anna": 3,
+   "Bohdan": 4,
+   "Kira": 1,
+   "Dmytro": 2
+  },
+  "objective": 2
+ },
+ "trace": {
+  "reasoning": "Given the conditions, let's analyze the order of the runners step by step. We know that Kira finished before Anna (condition 1), Bohdan finished immediately after Anna (condition 2), and Dmytro was neither first nor last (condition 3). Let's deduce the order based on these conditions. Since Bohdan finished immediately after Anna, we can write this as A - B, where A is Anna and B is Bohdan. Kira must have finished before Anna, so Kira could be either before A or before A and B. Dmytro cannot be in the first or last position. Let's try to fit Dmytro into the middle positions. If we place Dmytro in position 2, then Kira must be in position 1, Anna in position 3, and Bohdan in position 4. This satisfies all conditions: Kira before Anna, Bohdan immediately after Anna, and Dmytro in the middle. Therefore, the order is Kira, Anna, Bohdan, Dmytro. This is the only order that satisfies all conditions."
+ },
+ "error": null,
+ "seconds": 5.1,
+ "llm_calls": 1
+}

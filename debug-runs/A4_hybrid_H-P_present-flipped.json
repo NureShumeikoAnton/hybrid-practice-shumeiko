@@ -1,0 +1,95 @@
+{
+ "problem": "A4",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-10-07T09:45:38",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Anya": "knave",
+   "Borys": "knight",
+   "Vika": "knave"
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Anya": [
+       0,
+       1
+      ],
+      "Borys": [
+       0,
+       1
+      ],
+      "Vika": [
+       0,
+       1
+      ]
+     },
+     "all_different": [
+      [
+       "Anya",
+       "Borys",
+       "Vika"
+      ]
+     ],
+     "constraints": [
+      "Anya < Borys + 1",
+      "Borys == (Anya == Vika) + 1",
+      "Borys < Vika + 1",
+      "Vika == (Anya == Borys) + 1",
+      "Anya != 1",
+      "Borys != 1",
+      "Vika != 1"
+     ]
+    },
+    "errors": [
+     "all_different ['Anya', 'Borys', 'Vika']: 3 variables but only 2 possible values, so this group can never hold. Write \"all_different\": [] instead."
+    ]
+   },
+   {
+    "ir": {
+     "variables": {
+      "Anya": [
+       0,
+       1
+      ],
+      "Borys": [
+       0,
+       1
+      ],
+      "Vika": [
+       0,
+       1
+      ]
+     },
+     "all_different": [],
+     "constraints": [
+      "Anya == (Borys == 0)",
+      "Borys == (Anya == Vika)",
+      "Vika == (Borys == 1)"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "unique",
+   "n_solutions": 1,
+   "objective": null,
+   "first_solution": {
+    "Anya": 1,
+    "Borys": 0,
+    "Vika": 0
+   }
+  }
+ },
+ "error": null,
+ "seconds": 35.1,
+ "llm_calls": 3
+}
